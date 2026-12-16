@@ -9,7 +9,7 @@ import math
 while True:
     try:
         radius = int(input("Enter the radius: "))
-        if radius < 0:
+        if radius > 0:
             break
         print("Please enter a number above 0.")
     except ValueError:
