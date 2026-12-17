@@ -1,3 +1,6 @@
+#Purpose: Create a simple library management system
+#Spec: Implement functions for managing a list of books in a library
+#Logic: Use list operations and functions to add, remove, search, sort, and manage books in the library.
 
 # TASK 1 - CREATING THE LIBRARY LIST
 
