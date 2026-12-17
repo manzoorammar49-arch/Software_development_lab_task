@@ -354,3 +354,15 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Reflection questions
+# 1. append() adds one item to the end of a list, extend() adds every item from another list.
+# 2. index() gives a ValueError if the value is not in the list, so I check with "in" first.
+# 3. Linear search checks each item one by one from the start until it finds a match.
+# 4. remove() deletes by value, pop() deletes by position and gives back the removed item.
+# 5. count() shows how many copies of a book there are, which helps find duplicates.
+# 6. sort(reverse=True) sorts Z to A, reverse() just flips the current order without sorting.
+# 7. copy() makes a separate list, but assigning just gives the same list a second name, so changes affect both.
+# 8. Functions split a big program into small parts that are easier to test and reuse.
+# 9. The menu just calls the functions I already made, so I did not have to write the code again.
+# 10. Saving the books to a file, so the library is not lost when the program closes.
